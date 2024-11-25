@@ -5,7 +5,7 @@ O versionamento da documentação traz benefícios como consultar o histórico d
 
 # Documentação do Projeto: Sistema Hospitalar
 
-## 1. Descrição Funcional
+## 1. Descrição
 
 ### Objetivo do Projeto
 O sistema hospitalar visa oferecer uma plataforma para a gestão de pacientes, médicos, agendamentos de consultas, controle de medicamentos e registros médicos. O sistema será acessível por usuários médicos e administrativos, com segurança e eficiência para lidar com informações sensíveis de saúde.
