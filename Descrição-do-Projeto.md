@@ -2,7 +2,6 @@
 
 O versionamento da documentação traz benefícios como consultar o histórico de mudança, a possibilidade de restaurar versões anteriores, cooperação entre equipe e permitir consultas dos gerentes do projeto.
 
----
 
 # Documentação do Projeto: Sistema Hospitalar
 
@@ -17,7 +16,6 @@ O sistema hospitalar visa oferecer uma plataforma para a gestão de pacientes, m
 - O sistema deve garantir a privacidade dos dados dos pacientes, com autenticação segura.
 - O sistema deve fornecer relatórios e notificações.
 
----
 
 ## 2. Estrutura do Sistema
 
@@ -62,7 +60,6 @@ Gera relatórios sobre os dados do sistema, como quantidade de consultas realiza
   - Geração de relatórios médicos.
   - Envio de notificações de consultas e alertas.
 
----
 
 ## 3. Descrição Técnica de Cada Módulo
 
@@ -81,7 +78,6 @@ Gera relatórios sobre os dados do sistema, como quantidade de consultas realiza
 - **Interfaces**: Tela de geração de relatórios, painel de notificações.
 - **Requisitos**: O sistema deve permitir a criação de relatórios sobre o número de pacientes atendidos e enviar notificações para médicos e pacientes sobre as consultas.
 
----
 
 ## 4. Fluxos de Trabalho
 
